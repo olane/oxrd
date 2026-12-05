@@ -11,6 +11,44 @@ eleventyNavigation:
 Oxford Road is increasingly being used as a rat run to the A14, bringing more
 vehicles, more risk, and more disruption to our daily lives.
 
+## What the traffic data shows
+
+You may not know that Oxford Road has been counting traffic for several years.
+This year, the data shows **2,131 vehicle movements on the average weekday**.
+The busiest day was 26th February, with **3,021 vehicle movements** recorded.
+You can view the traffic data on the
+[traffic counter page](/kb/local-issues/traffic-counter/).
+
+This amount of traffic on our roads is concerning; it exceeds many
+recommendations for residential, 20 mph streets like Windsor Road and Oxford
+Road. Particularly as both these streets include signed cycle routes and a
+walking route to a primary school.
+
+As Cambridge continues to grow, Oxford Road and Windsor Road are expected to
+get busier. Traffic calming measures already tried include signage, speed bumps,
+in-road planting, road-painting, and a width restriction. There are traffic
+calming measures possibly remaining. These are connected to the pinch point near
+to Co-op.
+
+## Have your say: traffic survey
+
+We and your councillors are keen to understand your views about these remaining
+measures, so throughout December we are inviting residents to complete a short
+traffic survey. Whether you are supportive, opposed or undecided, your opinion
+matters. The more residents who take part, the better we can understand the
+community's priorities.
+
+<p class="cta-wrapper">
+  <a class="cta" href="https://docs.google.com/forms/d/e/1FAIpQLSeV53PVakR8mUmi3HmWOeOjJikMz_lgqXsuYlq_W1DeKRE5Zw/viewform">
+    Take the traffic survey
+  </a>
+</p>
+
+You can also email [hello@oxrd.co.uk](mailto:hello@oxrd.co.uk) to request an
+electronic copy, or collect a paper copy from No. 9 Oxford Road.
+
+Please take a few minutes to have your say. Your views are important.
+
 ## Why this matters
 
 Traffic pressures are only set to rise with:
