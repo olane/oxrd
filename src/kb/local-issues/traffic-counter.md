@@ -17,8 +17,12 @@ This provides valuable data to support our [rat running campaign](/kb/local-issu
 
 If you want to know more, including how to access the raw data for further analysis, contact Oli Lane.
 
+You can view the traffic data at
+[telraam.olane.dev](https://telraam.olane.dev), or see the counter's
+[official Telraam page](https://telraam.net/en/location/9000009244).
+
 <p class="cta-wrapper">
-  <a class="cta" href="https://telraam.net/en/location/9000009244">
+  <a class="cta" href="https://telraam.olane.dev">
     See the counter data
   </a>
 </p>
